@@ -1,0 +1,11 @@
+
+avrdude: AVR device initialized and ready to accept instructions
+
+Reading | ################################################## | 100% 0.00s
+
+avrdude: Device signature = 0x1e930b (probably t85)
+
+avrdude: safemode: Fuses OK (E:FF, H:DF, L:E2)
+
+avrdude done.  Thank you.
+
